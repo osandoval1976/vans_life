@@ -1,0 +1,13 @@
+- generic [ref=f16e2]:
+  - banner [ref=f16e3]:
+    - link "#VanLife" [ref=f16e4] [cursor=pointer]:
+      - /url: /
+    - navigation [ref=f16e5]:
+      - link "Host" [ref=f16e6] [cursor=pointer]:
+        - /url: /host
+      - link "About" [ref=f16e7] [cursor=pointer]:
+        - /url: /about
+      - link "Vans" [ref=f16e8] [cursor=pointer]:
+        - /url: /vans
+  - heading "Loading..." [level=1] [ref=f16e9]
+  - contentinfo [ref=f16e10]: "© 2022 #VANLIFE"

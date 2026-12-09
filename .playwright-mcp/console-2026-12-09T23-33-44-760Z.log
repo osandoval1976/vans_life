@@ -1,0 +1,2 @@
+[      43ms] [LOG] %c Console Ninja extension is connected to Vite, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :1
+[     108ms] [LOG] Mirage: Passthrough request for POST https://firestore.googleapis.com/v1/projects/vanlife-a1af5/databases/(default)/documents:runQuery?key=AIzaSyD_k3v3HK3tKEqhlqFHPkwogW7PqEqhGhk @ http://127.0.0.1:4173/assets/index-B7C0jJVO.js:1394
