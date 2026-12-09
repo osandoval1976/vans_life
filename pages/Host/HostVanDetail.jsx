@@ -1,10 +1,6 @@
 import React from "react"
 import { useParams, Link, NavLink, Outlet } from "react-router-dom"
-<<<<<<< HEAD
-import { getHostVans } from "../../api"
-=======
 import {getVan  } from "../../api"
->>>>>>> 69f0b81030f374580fbd899bc35d0ad9f899c17e
 
 export default function HostVanDetail() {
     const [currentVan, setCurrentVan] = React.useState(null)
@@ -16,11 +12,7 @@ export default function HostVanDetail() {
         async function loadVans() {
             setLoading(true)
             try {
-<<<<<<< HEAD
-                const data = await getHostVans(id)
-=======
                 const data = await getVan(id)
->>>>>>> 69f0b81030f374580fbd899bc35d0ad9f899c17e
                 setCurrentVan(data)
             } catch (err) {
                 setError(err)
@@ -94,7 +86,3 @@ export default function HostVanDetail() {
         </section>
     )
 }
-<<<<<<< HEAD
-
-=======
->>>>>>> 69f0b81030f374580fbd899bc35d0ad9f899c17e
