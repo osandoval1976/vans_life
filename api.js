@@ -4,7 +4,13 @@ import {
     collection,
     doc,
     getDocs,
+<<<<<<< HEAD
     getDoc
+=======
+    getDoc,
+    query,
+    where
+>>>>>>> 69f0b81030f374580fbd899bc35d0ad9f899c17e
 } from "firebase/firestore/lite"
 
 const firebaseConfig = {
@@ -40,6 +46,7 @@ export async function getVan(id) {
     }
 }
 
+<<<<<<< HEAD
 export async function getHostVans(id) {
     const url = id ? `/api/host/vans/${id}` : "/api/host/vans"
     const res = await fetch(url)
@@ -52,6 +59,16 @@ export async function getHostVans(id) {
     }
     const data = await res.json()
     return data.vans
+=======
+export async function getHostVans() {
+    const q = query(vansCollectionRef, where("hostId", "==", "123"))
+    const snapshot = await getDocs(q)
+    const vans = snapshot.docs.map(doc => ({
+        ...doc.data(),
+        id: doc.id
+    }))
+    return vans
+>>>>>>> 69f0b81030f374580fbd899bc35d0ad9f899c17e
 }
 
 export async function loginUser(creds) {
@@ -67,6 +84,10 @@ export async function loginUser(creds) {
             status: res.status
         }
     }
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> 69f0b81030f374580fbd899bc35d0ad9f899c17e
     return data
 }
