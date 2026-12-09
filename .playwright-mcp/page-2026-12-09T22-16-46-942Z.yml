@@ -1,0 +1,25 @@
+- generic [ref=f2e3]:
+  - banner [ref=f2e4]:
+    - link "#VanLife" [ref=f2e5] [cursor=pointer]:
+      - /url: /
+    - navigation [ref=f2e6]:
+      - link "Host" [ref=f2e7] [cursor=pointer]:
+        - /url: /host
+      - link "About" [ref=f2e8] [cursor=pointer]:
+        - /url: /about
+      - link "Vans" [ref=f2e9] [cursor=pointer]:
+        - /url: /vans
+      - link [ref=f2e10] [cursor=pointer]:
+        - /url: /login
+      - button "X" [ref=f2e12]
+  - main [ref=f2e13]:
+    - generic [ref=f2e14]:
+      - generic [ref=f2e16]:
+        - heading "Don’t squeeze in a sedan when you could relax in a van." [level=1] [ref=f2e17]
+        - paragraph [ref=f2e18]: Our mission is to enliven your road trip with the perfect travel van rental. Our vans are recertified before each trip to ensure your travel plans can go off without a hitch. (Hitch costs extra 😉)
+        - paragraph [ref=f2e19]: Our team is full of vanlife enthusiasts who know firsthand the magic of touring the world on 4 wheels.
+      - generic [ref=f2e20]:
+        - heading "Your destination is waiting. Your van is ready." [level=2] [ref=f2e21]: Your destination is waiting.Your van is ready.
+        - link "Explore our vans" [ref=f2e22] [cursor=pointer]:
+          - /url: /vans
+  - contentinfo [ref=f2e23]: "© 2022 #VANLIFE"
