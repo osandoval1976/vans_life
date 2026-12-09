@@ -2,7 +2,7 @@ import React from "react"
 import { Link, useParams, useLocation } from "react-router-dom"
 import { getVan } from "../../api"
 
-export default function VanDetail() {
+export default function VansDetail() {
     const [van, setVan] = React.useState(null)
     const [loading, setLoading] = React.useState(false)
     const [error, setError] = React.useState(null)
